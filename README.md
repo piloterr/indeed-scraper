@@ -166,7 +166,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `founded` | object |  |
+| `founded` | null |  |
 | `revenue` | string |  |
 | `website` | string |  |
 | `industry` | string |  |
@@ -318,7 +318,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].salaries_url` | string |  |
 | `results[].reviews_count` | integer |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.count` | integer |  |
 | `pagination.has_next` | boolean |  |
 
@@ -431,18 +431,18 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `url` | string |  |
 | `title` | string |  |
-| `salary` | object |  |
+| `salary` | null |  |
 | `job_key` | string |  |
-| `benefits` | object |  |
+| `benefits` | null |  |
 | `job_type` | string |  |
 | `location` | string |  |
 | `company_url` | string |  |
 | `description` | string |  |
-| `remote_work` | object |  |
+| `remote_work` | null |  |
 | `company_name` | string |  |
 | `posted_today` | boolean |  |
 | `urgently_hiring` | boolean |  |
-| `remote_work_type` | object |  |
+| `remote_work_type` | null |  |
 
 ## Indeed Job Salary API
 
@@ -704,9 +704,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `by_period.YEARLY` | object |  |
 | `by_period.MONTHLY` | object |  |
 | `title_slug` | string |  |
-| `location_slug` | object |  |
-| `related_titles` | object |  |
-| `national_salary` | object |  |
+| `location_slug` | null |  |
+| `related_titles` | null |  |
+| `national_salary` | null |  |
 | `top_paying_cities[]` | object[] |  |
 | `top_paying_cities[].url` | string |  |
 
@@ -847,14 +847,14 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[]` | object[] |  |
 | `results[].url` | string |  |
 | `results[].title` | string |  |
-| `results[].salary` | object |  |
+| `results[].salary` | null |  |
 | `results[].job_key` | string |  |
 | `results[].location` | string |  |
 | `results[].sponsored` | boolean |  |
 | `results[].attributes` | string[] |  |
 | `results[].company_name` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.count` | integer |  |
 | `pagination.has_next` | boolean |  |
