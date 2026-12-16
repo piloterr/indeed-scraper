@@ -18,11 +18,11 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Indeed Company Info API](#indeed-company-info-api) | `/v2/indeed/company/info` | 2 | Indeed Company Info API. Full employer profile by slug or URL. Browser rendering returns headcount, revenue, industry and FAQ or review blocks. |
-| [Indeed Company Search API](#indeed-company-search-api) | `/v2/indeed/company/search` | 2 | Indeed Company Search API. Search fr.indeed.com employer profiles by keyword or URL. Browser rendering returns ratings, industry and profile links. |
-| [Indeed Job Info API](#indeed-job-info-api) | `/v2/indeed/job/info` | 2 | Indeed Job Info API. Fetch a full job posting by viewjob URL, sponsored click URL or job key. Browser rendering returns description and structured salary. |
-| [Indeed Job Salary API](#indeed-job-salary-api) | `/v2/indeed/job/salary` | 2 | Indeed Job Salary API. Career salary aggregates by job title slug or URL. Browser rendering returns median, percentiles and top paying cities. |
-| [Indeed Job Search API](#indeed-job-search-api) | `/v2/indeed/job/search` | 2 | Indeed Job Search API. Search fr.indeed.com job listings by keyword or URL. Browser rendering returns cards with salary snippets and pagination. |
+| [Indeed Company Info API](#indeed-company-info-api) | `/v2/indeed/company/info` | 200 | Indeed Company Info API. Full employer profile by slug or URL. Browser rendering returns headcount, revenue, industry and FAQ or review blocks. |
+| [Indeed Company Search API](#indeed-company-search-api) | `/v2/indeed/company/search` | 200 | Indeed Company Search API. Search fr.indeed.com employer profiles by keyword or URL. Browser rendering returns ratings, industry and profile links. |
+| [Indeed Job Info API](#indeed-job-info-api) | `/v2/indeed/job/info` | 200 | Indeed Job Info API. Fetch a full job posting by viewjob URL, sponsored click URL or job key. Browser rendering returns description and structured salary. |
+| [Indeed Job Salary API](#indeed-job-salary-api) | `/v2/indeed/job/salary` | 200 | Indeed Job Salary API. Career salary aggregates by job title slug or URL. Browser rendering returns median, percentiles and top paying cities. |
+| [Indeed Job Search API](#indeed-job-search-api) | `/v2/indeed/job/search` | 200 | Indeed Job Search API. Search fr.indeed.com job listings by keyword or URL. Browser rendering returns cards with salary snippets and pagination. |
 
 ## Table of contents
 
@@ -58,7 +58,7 @@ pip install requests        # Python
 
 Indeed Company Info API. Full employer profile by slug or URL. Browser rendering returns headcount, revenue, industry and FAQ or review blocks.
 
-`GET | POST https://api.piloterr.com/v2/indeed/company/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/indeed/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -183,7 +183,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Indeed Company Search API. Search fr.indeed.com employer profiles by keyword or URL. Browser rendering returns ratings, industry and profile links.
 
-`GET | POST https://api.piloterr.com/v2/indeed/company/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/indeed/company/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -326,7 +326,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Indeed Job Info API. Fetch a full job posting by viewjob URL, sponsored click URL or job key. Browser rendering returns description and structured salary.
 
-`GET | POST https://api.piloterr.com/v2/indeed/job/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/indeed/job/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -448,7 +448,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Indeed Job Salary API. Career salary aggregates by job title slug or URL. Browser rendering returns median, percentiles and top paying cities.
 
-`GET | POST https://api.piloterr.com/v2/indeed/job/salary` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/indeed/job/salary` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -714,7 +714,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Indeed Job Search API. Search fr.indeed.com job listings by keyword or URL. Browser rendering returns cards with salary snippets and pagination.
 
-`GET | POST https://api.piloterr.com/v2/indeed/job/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/indeed/job/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -903,7 +903,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/indeed/company/info` **2**, `/v2/indeed/company/search` **2**, `/v2/indeed/job/info` **2**, `/v2/indeed/job/salary` **2**, `/v2/indeed/job/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/indeed/company/info` **200**, `/v2/indeed/company/search` **200**, `/v2/indeed/job/info` **200**, `/v2/indeed/job/salary` **200**, `/v2/indeed/job/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Indeed API return?
 
