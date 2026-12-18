@@ -8,21 +8,21 @@
 
 The **Piloterr Indeed Scraper API** lets you extract public data from Indeed as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Indeed Company Info API** — Indeed Company Info API.
-- **Indeed Company Search API** — Indeed Company Search API.
-- **Indeed Job Info API** — Indeed Job Info API.
-- **Indeed Job Salary API** — Indeed Job Salary API.
-- **Indeed Job Search API** — Indeed Job Search API.
+- **Indeed Company Info API** — Indeed Company Info API: full fr.indeed.com employer profile by slug or URL, with founding year, revenue, headcount, industry, headquarters and FAQ.
+- **Indeed Company Search API** — Indeed Company Search API: search fr.indeed.com employers by keyword or URL, with name, logo, rating, review count, industry and profile links.
+- **Indeed Job Info API** — Indeed Job Info API: fetch a full fr.indeed.com job posting by viewjob URL, sponsored URL or job key, with description and structured salary.
+- **Indeed Job Salary API** — Indeed Job Salary API: salary data by job title, URL or title and location, with median, percentiles, pay periods and top paying cities or companies.
+- **Indeed Job Search API** — Indeed Job Search API: search fr.indeed.com job listings by keyword or URL, with job key, title, company, location, salary snippets and pagination.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Indeed Company Info API](#indeed-company-info-api) | `/v2/indeed/company/info` | 200 | Indeed Company Info API. Full employer profile by slug or URL. Browser rendering returns headcount, revenue, industry and FAQ or review blocks. |
-| [Indeed Company Search API](#indeed-company-search-api) | `/v2/indeed/company/search` | 200 | Indeed Company Search API. Search fr.indeed.com employer profiles by keyword or URL. Browser rendering returns ratings, industry and profile links. |
-| [Indeed Job Info API](#indeed-job-info-api) | `/v2/indeed/job/info` | 200 | Indeed Job Info API. Fetch a full job posting by viewjob URL, sponsored click URL or job key. Browser rendering returns description and structured salary. |
-| [Indeed Job Salary API](#indeed-job-salary-api) | `/v2/indeed/job/salary` | 200 | Indeed Job Salary API. Career salary aggregates by job title slug or URL. Browser rendering returns median, percentiles and top paying cities. |
-| [Indeed Job Search API](#indeed-job-search-api) | `/v2/indeed/job/search` | 200 | Indeed Job Search API. Search fr.indeed.com job listings by keyword or URL. Browser rendering returns cards with salary snippets and pagination. |
+| [Indeed Company Info API](#indeed-company-info-api) | `/v2/indeed/company/info` | 200 | Indeed Company Info API |
+| [Indeed Company Search API](#indeed-company-search-api) | `/v2/indeed/company/search` | 200 | Indeed Company Search API |
+| [Indeed Job Info API](#indeed-job-info-api) | `/v2/indeed/job/info` | 200 | Indeed Job Info API |
+| [Indeed Job Salary API](#indeed-job-salary-api) | `/v2/indeed/job/salary` | 200 | Indeed Job Salary API |
+| [Indeed Job Search API](#indeed-job-search-api) | `/v2/indeed/job/search` | 200 | Indeed Job Search API |
 
 ## Table of contents
 
@@ -56,7 +56,7 @@ pip install requests        # Python
 
 ## Indeed Company Info API
 
-Indeed Company Info API. Full employer profile by slug or URL. Browser rendering returns headcount, revenue, industry and FAQ or review blocks.
+Indeed Company Info API: full fr.indeed.com employer profile by slug or URL, with founding year, revenue, headcount, industry, headquarters and FAQ.
 
 `GET | POST https://api.piloterr.com/v2/indeed/company/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -181,7 +181,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Indeed Company Search API
 
-Indeed Company Search API. Search fr.indeed.com employer profiles by keyword or URL. Browser rendering returns ratings, industry and profile links.
+Indeed Company Search API: search fr.indeed.com employers by keyword or URL, with name, logo, rating, review count, industry and profile links.
 
 `GET | POST https://api.piloterr.com/v2/indeed/company/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -324,7 +324,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Indeed Job Info API
 
-Indeed Job Info API. Fetch a full job posting by viewjob URL, sponsored click URL or job key. Browser rendering returns description and structured salary.
+Indeed Job Info API: fetch a full fr.indeed.com job posting by viewjob URL, sponsored URL or job key, with description and structured salary.
 
 `GET | POST https://api.piloterr.com/v2/indeed/job/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -446,7 +446,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Indeed Job Salary API
 
-Indeed Job Salary API. Career salary aggregates by job title slug or URL. Browser rendering returns median, percentiles and top paying cities.
+Indeed Job Salary API: salary data by job title, URL or title and location, with median, percentiles, pay periods and top paying cities or companies.
 
 `GET | POST https://api.piloterr.com/v2/indeed/job/salary` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -712,7 +712,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Indeed Job Search API
 
-Indeed Job Search API. Search fr.indeed.com job listings by keyword or URL. Browser rendering returns cards with salary snippets and pagination.
+Indeed Job Search API: search fr.indeed.com job listings by keyword or URL, with job key, title, company, location, salary snippets and pagination.
 
 `GET | POST https://api.piloterr.com/v2/indeed/job/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
